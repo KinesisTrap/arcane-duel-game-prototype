@@ -1,0 +1,165 @@
+[
+  {
+    "id": "arcane_spark",
+    "name": "Arcane Spark",
+    "cost": 0,
+    "type": "resource",
+    "element": "neutral",
+    "deck": "starter",
+    "description": "Gain 1 Arcane Power when played. Spend Arcane to buy cards and essences.",
+    "effects": [{ "type": "gain_arcane", "amount": 1 }]
+  },
+  {
+    "id": "apprentice",
+    "name": "Apprentice",
+    "cost": 0,
+    "type": "creature",
+    "element": "neutral",
+    "deck": "starter",
+    "attack": 1,
+    "health": 1,
+    "description": "A 1/1 creature. All creatures attack automatically at the end of your turn."
+  },
+  {
+    "id": "fire_essence",
+    "name": "Fire Essence",
+    "cost": 2,
+    "type": "essence",
+    "element": "fire",
+    "deck": "essence",
+    "buyCurrency": "arcane",
+    "description": "Spend 2 Arcane to bank 1 Fire Essence. Fire Essence is used to buy Fire cards. Always available."
+  },
+  {
+    "id": "water_essence",
+    "name": "Water Essence",
+    "cost": 2,
+    "type": "essence",
+    "element": "water",
+    "deck": "essence",
+    "buyCurrency": "arcane",
+    "description": "Spend 2 Arcane to bank 1 Water Essence. Water Essence is used to buy Water cards. Always available."
+  },
+  {
+    "id": "fire_elemental",
+    "name": "Fire Elemental",
+    "cost": 2,
+    "type": "creature",
+    "element": "fire",
+    "deck": "fire",
+    "buyCurrency": "fire_essence",
+    "copies": 2,
+    "attack": 4,
+    "health": 3,
+    "description": "A 4/3 aggressive creature. Bought with 2 Fire Essence; goes into your deck."
+  },
+  {
+    "id": "fire_bolt",
+    "name": "Fire Bolt",
+    "cost": 1,
+    "type": "spell",
+    "element": "fire",
+    "deck": "fire",
+    "buyCurrency": "fire_essence",
+    "copies": 6,
+    "description": "Deal 4 damage to any enemy. Bought with 1 Fire Essence; goes into your deck.",
+    "effects": [{ "type": "damage", "amount": 4, "target": "any_enemy" }]
+  },
+  {
+    "id": "fire_wand",
+    "name": "Fire Wand",
+    "cost": 2,
+    "type": "artifact",
+    "element": "fire",
+    "deck": "fire",
+    "buyCurrency": "fire_essence",
+    "copies": 1,
+    "description": "Equipped directly to your hero. Each Fire card you play adds 1 charge; at 3 charges, deal 3 damage to a random enemy, then reset.",
+    "artifactAbility": {
+      "trigger": "fire_card_played",
+      "chargesNeeded": 3,
+      "effect": { "type": "damage", "amount": 3, "target": "random_enemy" }
+    }
+  },
+  {
+    "id": "water_spirit",
+    "name": "Water Spirit",
+    "cost": 2,
+    "type": "creature",
+    "element": "water",
+    "deck": "water",
+    "buyCurrency": "water_essence",
+    "copies": 2,
+    "attack": 2,
+    "health": 6,
+    "description": "A 2/6 sturdy creature. Battlecry: restore 3 Health to your hero. Bought with 2 Water Essence.",
+    "effects": [{ "type": "heal", "amount": 3, "target": "self_hero" }]
+  },
+  {
+    "id": "healing_stream",
+    "name": "Healing Stream",
+    "cost": 1,
+    "type": "spell",
+    "element": "water",
+    "deck": "water",
+    "buyCurrency": "water_essence",
+    "copies": 6,
+    "description": "Restore 4 Health to your hero. Bought with 1 Water Essence; goes into your deck.",
+    "effects": [{ "type": "heal", "amount": 4, "target": "self_hero" }]
+  },
+  {
+    "id": "water_crystal",
+    "name": "Water Crystal",
+    "cost": 2,
+    "type": "artifact",
+    "element": "water",
+    "deck": "water",
+    "buyCurrency": "water_essence",
+    "copies": 1,
+    "description": "Equipped directly to your hero. Each Water card you play adds 1 charge; at 3 charges, restore 3 Health to your hero, then reset.",
+    "artifactAbility": {
+      "trigger": "water_card_played",
+      "chargesNeeded": 3,
+      "effect": { "type": "heal", "amount": 3, "target": "self_hero" }
+    }
+  },
+  {
+    "id": "guardian",
+    "name": "Guardian",
+    "cost": 3,
+    "type": "creature",
+    "element": "neutral",
+    "deck": "arcane",
+    "buyCurrency": "arcane",
+    "copies": 5,
+    "attack": 1,
+    "health": 3,
+    "description": "A 1/3 defensive creature. Bought with 3 Arcane; goes into your deck."
+  },
+  {
+    "id": "arcane_sentinel",
+    "name": "Arcane Sentinel",
+    "cost": 4,
+    "type": "creature",
+    "element": "neutral",
+    "deck": "arcane",
+    "buyCurrency": "arcane",
+    "copies": 3,
+    "attack": 3,
+    "health": 3,
+    "description": "A 3/3 balanced creature. Bought with 4 Arcane; goes into your deck."
+  },
+  {
+    "id": "arcane_golem",
+    "name": "Arcane Golem",
+    "cost": 5,
+    "type": "creature",
+    "element": "neutral",
+    "deck": "arcane",
+    "buyCurrency": "arcane",
+    "copies": 2,
+    "attack": 4,
+    "health": 4,
+    "description": "A 4/4 powerful creature. Bought with 5 Arcane; goes into your deck."
+  }
+]

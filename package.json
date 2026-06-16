@@ -1,0 +1,12 @@
+{
+  "name": "arcane-duel",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @arcane-duel/web",
+    "build": "npm run build -w @arcane-duel/core && npm run build -w @arcane-duel/web",
+    "test": "npm run test -w @arcane-duel/core"
+  }
+}
