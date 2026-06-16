@@ -16,26 +16,28 @@ import {
   type PlayerId,
 } from '@arcane-duel/core';
 
+const asset = (p: string): string => `${import.meta.env.BASE_URL}${p.replace(/^\//, '')}`;
+
 const CARD_ART: Record<string, string> = {
-  arcane_spark: '/assets/arcane_spark.png',
-  apprentice: '/assets/apprentice.png',
-  fire_essence: '/assets/fire_essence.png',
-  water_essence: '/assets/water_essence.png',
-  fire_elemental: '/assets/fire_elemental.png',
-  fire_bolt: '/assets/fire_bolt.png',
-  fire_wand: '/assets/fire_wand.png',
-  water_spirit: '/assets/water_spirit.png',
-  healing_stream: '/assets/healing_stream.png',
-  water_crystal: '/assets/water_crystal.png',
-  guardian: '/assets/guardian.png',
-  arcane_sentinel: '/assets/arcane_sentinel.png',
-  arcane_golem: '/assets/arcane_golem.png',
+  arcane_spark: asset('assets/arcane_spark.png'),
+  apprentice: asset('assets/apprentice.png'),
+  fire_essence: asset('assets/fire_essence.png'),
+  water_essence: asset('assets/water_essence.png'),
+  fire_elemental: asset('assets/fire_elemental.png'),
+  fire_bolt: asset('assets/fire_bolt.png'),
+  fire_wand: asset('assets/fire_wand.png'),
+  water_spirit: asset('assets/water_spirit.png'),
+  healing_stream: asset('assets/healing_stream.png'),
+  water_crystal: asset('assets/water_crystal.png'),
+  guardian: asset('assets/guardian.png'),
+  arcane_sentinel: asset('assets/arcane_sentinel.png'),
+  arcane_golem: asset('assets/arcane_golem.png'),
 };
 
-const CARD_BACK = '/assets/card-back.png';
+const CARD_BACK = asset('assets/card-back.png');
 const HERO_ART: Record<PlayerId, string> = {
-  0: '/assets/hero_water.png',
-  1: '/assets/hero_fire.png',
+  0: asset('assets/hero_water.png'),
+  1: asset('assets/hero_fire.png'),
 };
 
 const TYPE_LABEL: Record<string, string> = {
